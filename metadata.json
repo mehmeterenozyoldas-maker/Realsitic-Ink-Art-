@@ -1,0 +1,5 @@
+{
+  "name": "Affective Materiality",
+  "description": "An interactive digital ink experience using hand tracking and procedural audio.",
+  "requestFramePermissions": ["camera"]
+}
